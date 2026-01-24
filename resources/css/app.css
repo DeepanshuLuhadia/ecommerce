@@ -1,0 +1,200 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary-50: #f0fdfa;
+    --color-primary-100: #ccfbf1;
+    --color-primary-200: #99f6e4;
+    --color-primary-300: #5eead4;
+    --color-primary-400: #2dd4bf;
+    --color-primary-500: #14b8a6;
+    --color-primary-600: #0d9488;
+    --color-primary-700: #0f766e;
+    --color-primary-800: #115e59;
+    --color-primary-900: #134e4a;
+    --color-primary-950: #042f2e;
+
+    --color-accent-50: #fff1f2;
+    --color-accent-100: #ffe4e6;
+    --color-accent-200: #fecdd3;
+    --color-accent-300: #fda4af;
+    --color-accent-400: #fb7185;
+    --color-accent-500: #f43f5e;
+    --color-accent-600: #e11d48;
+    --color-accent-700: #be123c;
+    --color-accent-800: #9f1239;
+    --color-accent-900: #881337;
+    --color-accent-950: #4c0519;
+}
+
+[x-cloak] {
+    display: none !important;
+}
+
+.glassmorphism {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.dark .glassmorphism {
+    background: rgba(15, 23, 42, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.premium-card {
+    background: white;
+    border-radius: 2rem;
+    border: 1px solid #e2e8f0;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.dark .premium-card {
+    background: #0f172a;
+    border: 1px solid #1e293b;
+}
+
+.premium-card:hover {
+    box-shadow: 0 30px 60px -12px rgba(20, 184, 166, 0.15);
+    transform: translateY(-8px);
+}
+
+.dark .premium-card:hover {
+    box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.6);
+    border-color: #334155;
+}
+
+.text-gradient {
+    background: linear-gradient(to right, #0d9488, #2dd4bf, #e11d48);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.btn-primary {
+    background-color: #0f172a;
+    color: white;
+    padding: 1.25rem 3rem;
+    border-radius: 2rem;
+    font-weight: 900;
+    font-size: 1.125rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: none;
+    box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.25);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.dark .btn-primary {
+    background-color: white;
+    color: #0f172a;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.btn-primary:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+
+.btn-primary:active {
+    transform: scale(0.95);
+}
+
+/* Dark mode input focus */
+.dark input:focus,
+.dark select:focus,
+.dark textarea:focus {
+    border-color: #14b8a6;
+    background-color: #1e293b;
+}
+
+/* Global Dark Mode Overrides */
+.dark body {
+    background-color: #020617;
+    color: #f8fafc;
+}
+
+body {
+    overflow-x: hidden;
+    width: 100%;
+}
+
+.dark .text-slate-900,
+.dark .text-gray-900,
+.dark .text-black {
+    color: #f8fafc !important;
+}
+
+.dark .text-slate-800,
+.dark .text-gray-800 {
+    color: #f1f5f9 !important;
+}
+
+.dark .text-slate-700,
+.dark .text-gray-700 {
+    color: #e2e8f0 !important;
+}
+
+.dark .text-slate-600,
+.dark .text-gray-600 {
+    color: #cbd5e1 !important;
+}
+
+.dark .text-slate-500,
+.dark .text-gray-500 {
+    color: #94a3b8 !important;
+}
+
+.dark .text-slate-400,
+.dark .text-gray-400 {
+    color: #64748b !important;
+}
+
+.dark .bg-slate-100,
+.dark .bg-gray-100 {
+    background-color: #0f172a !important;
+}
+
+.dark .bg-slate-50,
+.dark .bg-gray-50 {
+    background-color: #020617 !important;
+}
+
+.dark .bg-white {
+    background-color: #0f172a !important;
+}
+
+.dark .border-slate-200,
+.dark .border-gray-200 {
+    border-color: #1e293b !important;
+}
+
+.dark .border-slate-100,
+.dark .border-gray-100 {
+    border-color: #0f172a !important;
+}
+
+.dark .divide-slate-100,
+.dark .divide-gray-100 {
+    border-color: #0f172a !important;
+}
+
+.dark .divide-slate-200,
+.dark .divide-gray-200 {
+    border-color: #1e293b !important;
+}
+
+.dark .border-white\/20 {
+    border-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+.dark .shadow-sm {
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.5) !important;
+}
+
+.dark .shadow-xl {
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.5) !important;
+}
